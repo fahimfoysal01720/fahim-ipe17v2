@@ -69,6 +69,13 @@ Every document also has a shareable deep link: `index.html#doc=thesis`.
 > **The six PDFs currently in those folders are demo documents** generated for testing.
 > Replace them with your real reports — same path, any content.
 
+## 3a. General downloads
+
+The portfolio has a Downloads section with 10 PDF and 10 Excel placeholders. Once the files
+are provided, add PDFs as `downloads/pdfs/pdf-01.pdf` through `pdf-10.pdf` and Excel workbooks
+as `downloads/excel/excel-01.xlsx` through `excel-10.xlsx`. Update each placeholder title and
+replace its disabled button with a download link to the matching file.
+
 ## 4. Run it locally
 
 ```bash

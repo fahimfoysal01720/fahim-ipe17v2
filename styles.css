@@ -453,6 +453,26 @@ tbody tr:hover{background:color-mix(in srgb,var(--accent) 7%,transparent)}
 .project-card.is-entering{animation:cardIn .45s var(--ease-out) both}
 @keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 
+/* -------------------------------- downloads ------------------------------- */
+.downloads-intro{max-width:70ch;margin:-1.1rem 0 2rem;color:var(--muted)}
+.download-groups{display:grid;gap:2.5rem}
+.download-group-head{display:flex;align-items:center;gap:.8rem;margin-bottom:1rem}
+.download-group-head h3{font-size:1.15rem;line-height:1.3}
+.download-group-head p{font-size:.8rem;color:var(--muted)}
+.download-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:.9rem}
+.download-card{display:flex;min-width:0;flex-direction:column;align-items:flex-start;gap:.65rem;padding:1.1rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-sm)}
+.download-card-top{display:flex;width:100%;align-items:center;justify-content:space-between}
+.download-type{padding:.2rem .55rem;border-radius:7px;font-size:.68rem;font-weight:700;letter-spacing:.06em}
+.download-type.pdf{background:color-mix(in srgb,var(--err) 14%,transparent);color:#ff8585}
+.download-type.excel{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
+.download-number{font-size:.75rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+.download-card h4{font:600 .98rem var(--head)}
+.download-card p{min-height:2.7em;color:var(--muted);font-size:.75rem;line-height:1.5;overflow-wrap:anywhere}
+.download-card code{color:var(--text);font-size:.7rem}
+.download-card .btn{margin-top:auto}
+.download-card .btn:disabled{cursor:not-allowed;opacity:.55;transform:none}
+
 .empty-state{grid-column:1/-1;display:grid;place-items:center;gap:.8rem;padding:3rem 1rem;text-align:center;color:var(--muted);
   border:1px dashed var(--line-strong);border-radius:var(--r-lg)}
 .empty-state .ic{width:30px;height:30px;color:var(--muted);opacity:.7}
